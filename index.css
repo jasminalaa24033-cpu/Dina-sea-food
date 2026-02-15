@@ -1,0 +1,172 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+#home{
+}
+#home nav{
+    display: flex;
+    justify-content: space-between;
+}
+#home nav .logo{
+    width: 30%;
+    margin-left: 20px;
+    padding: 10px;
+}
+#home nav .links{
+    width: 70%;
+    margin-top: 20px;
+
+    
+}
+#home nav .links ul{
+    display: flex;
+    justify-content:space-around;
+    list-style-type: none;
+
+   
+}
+#home nav .logo img{
+    width: 100px;
+}
+#home nav .links ul a{
+    font-size: 20px;
+    text-decoration: none;
+    color:blue;
+}
+.photo{
+    background-color: aqua;
+    display: flex;
+    flex-wrap: wrap;
+
+    
+
+}
+
+.photo img:hover{
+    transform: scalex(1.5);
+}
+.photo div{
+    background-color: blue;
+    width: 25%;
+        overflow: hidden;
+}
+.photo div img{
+    width: 100%;
+    display: block;
+    transition: transform 1s;
+}
+.s1{
+    background-color: aqua;
+    /* text-align: center; */
+}
+.s1 h1{
+    text-align: center;
+}
+.s1 .par1{
+    text-align: center;
+}
+.s1 .img2{
+    display: flex;
+    justify-content: center;
+}
+.s1 .img2 div{
+    width: 20%;
+    
+
+}
+.s1 .img2 div img:hover{
+    transform: scale(1.2,1.2) rotate(360deg);
+}
+
+.s1 .img2 div img{
+    width: 100%;
+    transition:transform 2s ;
+}
+#contact{
+    background-image: url(./img/dina-seafood-7.jpg);
+    height: 500px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+   
+}
+#contact div{
+    background-color: blue;
+    width: 40%;
+    height: 300px;
+    position: relative;
+    left: 400px;
+    bottom: 20px;;
+    
+    
+}
+#contact div h2{
+    text-align: center;
+    padding: 50px;
+}
+#s3 h3{
+    text-align: center;
+    color: blue;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    margin-top: 10px;
+    transition:font-size 1s ;
+   
+}
+#s3 h3:hover{
+    font-size: 40px;
+}
+.about{
+   height: 500px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-around;
+    align-items: center; 
+    
+    
+
+}
+.about div{
+    width: 30%;
+    text-align: center;
+    margin-bottom: 30px;
+}
+#s3 .about h4{
+    color: blue;
+    font-size: 20px;
+}
+#s3 .about h5{
+    color: darkred;
+    font-size: 17px;
+    animation:bob 5s 1 ;
+    transition: animation 8s;
+}
+@keyframes bob{
+   0%{
+    color:black;
+    font-size: 20px;
+    rotate:360deg ;
+   }
+    20%{
+    color: aqua;
+    }
+    40%{
+    color: blue;
+    }
+    60%{
+    color: brown;
+    }
+    80%{
+    color: darkred;
+    }
+    100%{
+        color: darkgreen;
+    }
+}
+
+
+
+
+
